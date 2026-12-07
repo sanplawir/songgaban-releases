@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>songgaban — Live 6-String Guitar Tabs, Chords &amp; Synced Lyrics</title>
+    <style>
+      :root {
+        --bg: #0b0e14;
+        --panel: #121722;
+        --elevated: #171d2b;
+        --border: #1e2738;
+        --emerald: #10b981;
+        --amber: #f59e0b;
+        --sky: #38bdf8;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: radial-gradient(circle at top center, #12202c 0%, var(--bg) 55%);
+        color: var(--text);
+        line-height: 1.55;
+      }
+      .wrap {
+        max-width: 1020px;
+        margin: 0 auto;
+        padding: 40px 20px 72px;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 14px;
+        border-radius: 999px;
+        background: rgba(16, 185, 129, 0.12);
+        border: 1px solid rgba(16, 185, 129, 0.35);
+        color: #6ee7b7;
+        font-size: 13px;
+        font-weight: 600;
+      }
+      h1 {
+        margin: 18px 0 12px;
+        font-size: clamp(2.1rem, 4.5vw, 3.3rem);
+        letter-spacing: -0.03em;
+        line-height: 1.1;
+      }
+      .lead {
+        max-width: 680px;
+        color: var(--muted);
+        font-size: 1.08rem;
+        margin-bottom: 32px;
+      }
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+        gap: 20px;
+        margin-bottom: 40px;
+      }
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .card h2 {
+        margin: 0 0 6px;
+        font-size: 1.25rem;
+      }
+      .card p {
+        margin: 0 0 16px;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 18px;
+        border-radius: 12px;
+        font-weight: 700;
+        text-decoration: none;
+        font-size: 0.95rem;
+        transition: transform 0.15s ease, opacity 0.15s ease;
+      }
+      .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+      .btn-win { background: var(--emerald); color: #052e22; }
+      .btn-and { background: var(--sky); color: #082032; }
+      .meta {
+        margin-top: 14px;
+        padding-top: 12px;
+        border-top: 1px solid var(--border);
+        font-size: 0.78rem;
+        color: var(--muted);
+        word-break: break-all;
+      }
+      .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 14px;
+      }
+      .feat {
+        background: var(--elevated);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 16px;
+      }
+      .feat h3 {
+        margin: 0 0 6px;
+        font-size: 0.98rem;
+        color: #fff;
+      }
+      .feat p {
+        margin: 0;
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+      footer {
+        margin-top: 44px;
+        text-align: center;
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+      code {
+        background: #0b0e14;
+        padding: 2px 6px;
+        border-radius: 6px;
+        font-size: 0.8em;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="badge" id="version-badge">songgaban v1.0.0 • 6-String Guitar Edition</div>
+      <h1>Live 6-String Guitar Tabs, Chords &amp; Synced Lyrics</h1>
+      <p class="lead">
+        Drop a YouTube song, upload an MP3/WAV, or listen live through your mic — <strong>songgaban</strong> generates Lead, Rhythm &amp; Acoustic 6-string guitar tabs with accompanied chord diagrams and always-available synced lyrics in real time.
+      </p>
+
+      <div class="cards">
+        <div class="card">
+          <div>
+            <h2>Windows Installer (x64)</h2>
+            <p>Includes native desktop player, built-in YouTube audio + caption extraction, LAN Android companion server, and one-click in-app auto-updates.</p>
+          </div>
+          <div>
+            <a id="win-btn" class="btn btn-win" href="https://github.com/sanplawir/songgaban-releases/releases/latest">
+              Download for Windows (.exe)
+            </a>
+            <div class="meta" id="win-meta">Loading release details...</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <h2>Android App (APK)</h2>
+            <p>Signed APK for Android 7.0+ with live mic listening, offline song library, chromatic tuner, interactive fretboard, and built-in in-app updates.</p>
+          </div>
+          <div>
+            <a id="and-btn" class="btn btn-and" href="https://github.com/sanplawir/songgaban-releases/releases/latest">
+              Download for Android (.apk)
+            </a>
+            <div class="meta" id="and-meta">Loading release details...</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="features">
+        <div class="feat">
+          <h3>YouTube &amp; Audio to 6-String Tabs</h3>
+          <p>Automatically separates Lead, Rhythm, and Acoustic 6-string guitar parts with ergonomic fret paths.</p>
+        </div>
+        <div class="feat">
+          <h3>Accompanied Chords Above Every Bar</h3>
+          <p>See Now Playing &amp; Up Next 6-string chord diagrams alongside beat-synced chord badges.</p>
+        </div>
+        <div class="feat">
+          <h3>Always-Available Synced Lyrics</h3>
+          <p>Pulls YouTube captions, synced LRC lyrics, live speech capture, or custom lyrics — always synced to playback.</p>
+        </div>
+        <div class="feat">
+          <h3>Built-In Auto-Updater</h3>
+          <p>New releases notify you inside both Windows &amp; Android apps, download with SHA-256 verification, and install in-place.</p>
+        </div>
+      </div>
+
+      <footer id="release-notes-box">
+        Latest update feed: <a href="./version.json" style="color: #6ee7b7">version.json</a>
+      </footer>
+    </div>
+
+    <script>
+      fetch('./version.json?t=' + Date.now())
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          document.getElementById('version-badge').textContent =
+            'songgaban v' + data.version + ' • 6-String Guitar Edition';
+          if (data.windows) {
+            var winBtn = document.getElementById('win-btn');
+            winBtn.href = data.windows.url;
+            winBtn.textContent = 'Download Windows (' + (data.windows.size / 1048576).toFixed(1) + ' MB)';
+            document.getElementById('win-meta').innerHTML =
+              'File: <code>' + data.windows.fileName + '</code><br/>SHA-256: <code>' + data.windows.sha256 + '</code>';
+          }
+          if (data.android) {
+            var andBtn = document.getElementById('and-btn');
+            andBtn.href = data.android.url;
+            andBtn.textContent = 'Download Android APK (' + (data.android.size / 1048576).toFixed(1) + ' MB)';
+            document.getElementById('and-meta').innerHTML =
+              'File: <code>' + data.android.fileName + '</code><br/>SHA-256: <code>' + data.android.sha256 + '</code>';
+          }
+        })
+        .catch(function () {});
+    </script>
+  </body>
+</html>

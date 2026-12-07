@@ -1,18 +1,18 @@
 {
-  "version": "1.0.0",
-  "versionCode": 100,
-  "releasedAt": "2026-12-07T13:15:00Z",
-  "releaseNotes": "Initial release of songgaban:\n• Live 6-string guitar tab generation from YouTube, uploaded audio, and Live Mic Listen\n• Lead, Rhythm & Acoustic 6-string tracks with accompanied chords above every bar\n• Always-available synced lyrics (YouTube captions, LRCLIB, Live Speech & Guide)\n• Interactive fretboard, Auto-Ramp speed trainer, chromatic tuner & built-in auto-updater",
+  "version": "1.0.1",
+  "versionCode": 101,
+  "releasedAt": "2026-12-07T14:50:00Z",
+  "releaseNotes": "v1.0.1:\n• Fixed Windows installer extraction using standard ZIP NSIS payload (fixes 'songgaban cannot be closed' and 'This app can't run on your PC' errors)\n• Hardened Android release build and updated download portal direct links\n• Live 6-string guitar tabs (Lead, Rhythm, Acoustic), accompanied chords & always-available synced lyrics",
   "windows": {
-    "url": "https://github.com/sanplawir/songgaban-releases/releases/download/v1.0.0/songgaban-Setup-1.0.0.exe",
-    "fileName": "songgaban-Setup-1.0.0.exe",
-    "size": 93975508,
-    "sha256": "1d8b6387152280d0927889d58dfae11132a1b96b04285b28304fb6c806bbc8e6"
+    "url": "https://github.com/sanplawir/songgaban-releases/releases/download/v1.0.1/songgaban-Setup-1.0.1.exe",
+    "fileName": "songgaban-Setup-1.0.1.exe",
+    "size": 121083250,
+    "sha256": "bd6c5f5801ea9534e9051455cc818af28de7ad8d1b8aa095e14137beae406b11"
   },
   "android": {
-    "url": "https://github.com/sanplawir/songgaban-releases/releases/download/v1.0.0/songgaban-1.0.0-release.apk",
-    "fileName": "songgaban-1.0.0-release.apk",
-    "size": 3221217,
-    "sha256": "07daa75f2fff6942974ed815b1e4ee63c665757ab412938cedc25b3d8787d554"
+    "url": "https://github.com/sanplawir/songgaban-releases/releases/download/v1.0.1/songgaban-1.0.1-release.apk",
+    "fileName": "songgaban-1.0.1-release.apk",
+    "size": 3258675,
+    "sha256": "0ab5ac04b9e3e37901fc285ffd9d29381271d07b45ae1db153f04ab363927dd4"
   }
 }

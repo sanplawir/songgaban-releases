@@ -73,9 +73,18 @@
         font-size: 1.25rem;
       }
       .card p {
-        margin: 0 0 16px;
+        margin: 0 0 14px;
         color: var(--muted);
         font-size: 0.92rem;
+      }
+      .tip {
+        font-size: 0.8rem;
+        color: #cbd5e1;
+        background: rgba(15, 23, 42, 0.7);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 8px 10px;
+        margin-bottom: 14px;
       }
       .btn {
         display: inline-flex;
@@ -87,6 +96,7 @@
         font-weight: 700;
         text-decoration: none;
         font-size: 0.95rem;
+        width: 100%;
         transition: transform 0.15s ease, opacity 0.15s ease;
       }
       .btn:hover { transform: translateY(-1px); opacity: 0.94; }
@@ -137,7 +147,7 @@
   </head>
   <body>
     <div class="wrap">
-      <div class="badge" id="version-badge">songgaban v1.0.0 • 6-String Guitar Edition</div>
+      <div class="badge" id="version-badge">songgaban v1.0.1 • 6-String Guitar Edition</div>
       <h1>Live 6-String Guitar Tabs, Chords &amp; Synced Lyrics</h1>
       <p class="lead">
         Drop a YouTube song, upload an MP3/WAV, or listen live through your mic — <strong>songgaban</strong> generates Lead, Rhythm &amp; Acoustic 6-string guitar tabs with accompanied chord diagrams and always-available synced lyrics in real time.
@@ -147,13 +157,22 @@
         <div class="card">
           <div>
             <h2>Windows Installer (x64)</h2>
-            <p>Includes native desktop player, built-in YouTube audio + caption extraction, LAN Android companion server, and one-click in-app auto-updates.</p>
+            <p>Native desktop player with built-in YouTube audio + caption extraction, LAN Android companion server, and one-click in-app auto-updates.</p>
+            <div class="tip">If Windows SmartScreen warns on first launch, click <strong>More info → Run anyway</strong>.</div>
           </div>
           <div>
-            <a id="win-btn" class="btn btn-win" href="https://github.com/sanplawir/songgaban-releases/releases/latest">
-              Download for Windows (.exe)
+            <a
+              id="win-btn"
+              class="btn btn-win"
+              download="songgaban-Setup-1.0.1.exe"
+              href="https://github.com/sanplawir/songgaban-releases/releases/download/v1.0.1/songgaban-Setup-1.0.1.exe"
+            >
+              Download Windows (115.5 MB)
             </a>
-            <div class="meta" id="win-meta">Loading release details...</div>
+            <div class="meta" id="win-meta">
+              File: <code>songgaban-Setup-1.0.1.exe</code><br />
+              SHA-256: <code>bd6c5f5801ea9534e9051455cc818af28de7ad8d1b8aa095e14137beae406b11</code>
+            </div>
           </div>
         </div>
 
@@ -161,12 +180,21 @@
           <div>
             <h2>Android App (APK)</h2>
             <p>Signed APK for Android 7.0+ with live mic listening, offline song library, chromatic tuner, interactive fretboard, and built-in in-app updates.</p>
+            <div class="tip">Allow <strong>Install unknown apps</strong> for your browser/Files app when prompted to install.</div>
           </div>
           <div>
-            <a id="and-btn" class="btn btn-and" href="https://github.com/sanplawir/songgaban-releases/releases/latest">
-              Download for Android (.apk)
+            <a
+              id="and-btn"
+              class="btn btn-and"
+              download="songgaban-1.0.1-release.apk"
+              href="https://github.com/sanplawir/songgaban-releases/releases/download/v1.0.1/songgaban-1.0.1-release.apk"
+            >
+              Download Android APK (3.1 MB)
             </a>
-            <div class="meta" id="and-meta">Loading release details...</div>
+            <div class="meta" id="and-meta">
+              File: <code>songgaban-1.0.1-release.apk</code><br />
+              SHA-256: <code>0ab5ac04b9e3e37901fc285ffd9d29381271d07b45ae1db153f04ab363927dd4</code>
+            </div>
           </div>
         </div>
       </div>
@@ -191,7 +219,7 @@
       </div>
 
       <footer id="release-notes-box">
-        Latest update feed: <a href="./version.json" style="color: #6ee7b7">version.json</a>
+        Latest update feed: <a href="./version.json" style="color: #6ee7b7">version.json</a> • <a href="https://github.com/sanplawir/songgaban-releases/releases" style="color: #38bdf8">All Releases</a>
       </footer>
     </div>
 
@@ -204,6 +232,7 @@
           if (data.windows) {
             var winBtn = document.getElementById('win-btn');
             winBtn.href = data.windows.url;
+            winBtn.download = data.windows.fileName;
             winBtn.textContent = 'Download Windows (' + (data.windows.size / 1048576).toFixed(1) + ' MB)';
             document.getElementById('win-meta').innerHTML =
               'File: <code>' + data.windows.fileName + '</code><br/>SHA-256: <code>' + data.windows.sha256 + '</code>';
@@ -211,6 +240,7 @@
           if (data.android) {
             var andBtn = document.getElementById('and-btn');
             andBtn.href = data.android.url;
+            andBtn.download = data.android.fileName;
             andBtn.textContent = 'Download Android APK (' + (data.android.size / 1048576).toFixed(1) + ' MB)';
             document.getElementById('and-meta').innerHTML =
               'File: <code>' + data.android.fileName + '</code><br/>SHA-256: <code>' + data.android.sha256 + '</code>';
